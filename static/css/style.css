@@ -1,0 +1,31 @@
+:root{
+    --black: #000;
+    --green: rgb(6, 146, 6);
+    --white: #ffff;
+}
+/* GLOBAL CSS*/
+*{
+    margin: 0;
+    padding: 0;
+}
+ul{
+    list-style-type: none;
+}
+/*HEADER SECTION*/
+header{
+    background-color: var(--black);
+    color: var(--white);
+    padding: 15px 20px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+nav ul{
+    display: flex;
+    margin: auto;
+    justify-content: end;
+}
+nav ul li{
+    margin-right: 25px;
+}
